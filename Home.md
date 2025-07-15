@@ -1,5 +1,9 @@
-Welcome to the `MiniI18n` wiki!
+## Welcome to `MiniI18n` 🌐
 
-## Benchmark
+All documentation lives in the [README file](https://github.com/markets/mini_i18n#readme).
 
-Comparison with `I18n`: [script and results](https://gist.github.com/markets/eab1d4a82d22146b577a085d00f1185d). 
+### Other relevant links 
+
+- Benchmark [comparison](https://gist.github.com/markets/eab1d4a82d22146b577a085d00f1185d) against `I18n`
+- Default [localization files](https://github.com/markets/mini_i18n/tree/master/lib/mini_i18n/locales)
+- Alternative [i18n Ruby libraries](https://github.com/markets/awesome-ruby#internationalization)
